@@ -10,7 +10,7 @@ Currently learning `Java` and `C`
 
 |||
 |-|-|
-|**Languages**|`Python` `Java`|
+|**Languages**|`Python`|
 |**Architeture**| `OOP`|
 |**Tools**|`Git`
 
