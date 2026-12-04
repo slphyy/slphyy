@@ -1,0 +1,45 @@
+body {
+  width: 100%;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+}
+
+.sly {
+  color: black;
+}
+
+.sly h1 {
+  margin-bottom: 0px;
+}
+
+.sly span {
+  font-weight: 700;
+}
+
+#nickname {
+  font-size: 15px;
+  margin: 0%;
+}
+
+a {
+  color: rgb(96, 155, 192);
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.work {
+  background: rgb(223, 223, 223);
+  border-radius: 5px;
+  width: max-content;
+}
+
+.work p {
+  margin: 8px;
+  margin-bottom: 5px;
+  padding: 5px;
+}
+
+.work span {
+  font-weight: 700;
+}
