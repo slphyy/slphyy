@@ -16,6 +16,6 @@
 
 ## **Education**
 
-### **Bachelor of Computer and Information Sciencess**
+### **Bachelor of Computer and Information Sciences**
 
 Federal University of Vales do Jequitinhonha e Mucuri · 2023 - 202?
